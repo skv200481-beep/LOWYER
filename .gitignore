@@ -1,0 +1,23 @@
+# Локальные настройки Claude Code
+**/.claude/settings.local.json
+
+# Локальные настройки Obsidian
+.obsidian/
+
+# Учётные данные и закрытые ключи
+.env
+.env.*
+!.env.example
+**/credentials.json
+**/*.pem
+**/*.key
+**/*.pfx
+**/*.p12
+
+# Временные файлы Office и операционной системы
+~$*
+*.tmp
+*.temp
+Thumbs.db
+desktop.ini
+.DS_Store
